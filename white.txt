@@ -48,8 +48,9 @@ CHC动作电影,http://120.238.84.45:9901/tsfile/live/1094_1.m3u8?key=txiptv&pla
 翡翠台,https://10.fast.hidns.vip/163189/fct/
 翡翠台,http://116.77.239.26:44300/tsfile/live/0141_1.m3u8
 
-凤凰中文,http://112.92.129.96:9898/hls/128/index.m3u8
+
 凤凰中文,http://bobohome.ignorelist.com:20247/fengshows?id=2.m3u8
+凤凰中文,http://112.92.129.96:9898/hls/128/index.m3u8
 凤凰中文,http://cc.123.rr.kg/163189/fhzw
 凤凰中文,http://43.152.224.209/qctv.fengshows.cn/live/0701pcc72.flv
 凤凰中文,http://111.221.137.234:44330/tsfile/live/0141_2.m3u8?key=txiptv&playlive=0&authid=0
@@ -185,6 +186,7 @@ Tehran TV,https://live-aburayhan1109.telewebion.ir/ek/tehran/live/1080p/index.m3
 Tehran TV,https://ncdn.telewebion.ir/tehran/live/playlist.m3u8
 Tehran TV,https://live-aburayhan1109.telewebion.ir/ek/tehran/live/720p/index.m3u8
 Tehran TV,https://ncdn.telewebion.ir/tehran/live/1080p/index.m3u8
+Al Jazeera English,https://live-hls-web-aje-gcp.thehlive.com/AJE/index.m3u8
 Al Jazeera English,https://fta.ektv.in/live/318/master.m3u8
 Al Jazeera English,https://amg00222-amg00222c4-amgplt0002.playout.now3.amagi.tv/aljazeera-noscte/playlist.m3u8
 Al Jazeera English,http://stream.mcquack.net/131/index.m3u8
@@ -223,6 +225,13 @@ PMC,https://pmcrohls.wns.live/hls/stream.m3u8
 Persiana Music,https://musichls.persiana.live/hls/stream.m3u8
 Tin TV,https://tulixcdn.akamaized.net/tintv6/tintv/tintv/playlist.m3u8
 Tin TV,https://bozztv.com/1gbw5/tintv/tintv/playlist.m3u8
+FIFA,https://d2w9q46ikgrcwx.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-of5cbk3sav3w5/v1/sysdata_s_p_a_fifa_7/samsungheadend_us/latest/main/hls/playlist.m3u8
+Fasion TV,https://ftv1.b-cdn.net/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/manifest.m3u8
+Qello Concerts,https://lotus.stingray.com/manifest/qello-qello001-montreal/samsungtvplus/master.m3u8
+Totalmusic Concerts,https://cdn.40mediagroup.com/live/c7eds/Totalmusic_Concerts/SA_LIVE_hls_enc/master.m3u8
+MovieSphere,https://amg00353-lionsgatefilmsi-moviesphereaus-samsungau-7qzhf.amagi.tv/playlist/amg00353-lionsgatefilmsi-moviesphereaus-samsungau/playlist.m3u8
+NASA,https://ee119c17e6ed643893ff6ae377fe0693.7wzuvg.channel-assembly.mediatailor.us-east-1.amazonaws.com/v1/channel/NASAPrime/NASAPlus.m3u8
+Graham Norton,https://amg00654-itv-amg00654c35-rakuten-gb-7598.playouts.now.amagi.tv/playlist1080_p.m3u8
 八段锦,webview://https://tyj.wuhan.gov.cn/mas/openapi/pages.do?method=exPlay&appKey=gov&id=141894
 八段锦,https://dh5.cntv.qcloudcdn.com/asp/h5e/hls/1200/0303000a/3/default/16f98815d71f47daaee841b0c004ccd2/1200.m3u8
 八段锦,webview://https://haokan.baidu.com/v?pd=wisenatural&vid=5976017822360487968

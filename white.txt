@@ -15,8 +15,6 @@
 中天新闻台,http://31.43.191.125:8080/vip9781785523997/cf645f65dca1/34817
 中天新闻台,http://iptv12k.com:35461/live/test167/12345/1276.m3u8
 中天新闻台,http://iptv12k.com:35461/live/8032022060101/452381/1276.m3u8
-中天新闻台,http://111.0.115.129:8081/live/222ztxw.m3u8
-中天新闻台,http://111.0.115.129:8081/live/000ztxw.m3u8
 中天新闻台,http://206.187.210.30/sf/dk/dk.php?act=play&p=aHR0cDovLzEyOC4xNC4yMDYuMTY2L3B1bGwtZjUtbXB0Y3AuZmxpdmUuZG91eWluY2RuLmNvbS9saXZlL3p0eHcuZmx2&key=888
 中天新闻台,https://www.youtube.com/watch?v=vr3XyVCR4T0
 中天新闻台,http://dev.sugonedu.com:8081/live/999ztxw.m3u8
